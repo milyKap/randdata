@@ -25,7 +25,8 @@ The goal of randdata is to ...
 You can install the development version of randdata like so:
 
 ``` r
-# FILL THIS IN! HOW CAN PEOPLE INSTALL YOUR DEV PACKAGE?
+install.packages("randdata")
+pak::pak("yourname/randdata")
 ```
 
 ## Example

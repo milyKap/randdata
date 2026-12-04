@@ -1,10 +1,15 @@
 Package: randdata
-Title: What the Package Does (One Line, Title Case)
-Version: 0.0.0.9000
+Title: Pick a random piece of data
+Version: 0.1.0
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
+    person("Emily", "Kaprinski", , "ekaprinski@bryant.edu", role = c("aut", "cre"))
+Description: This package will pick a random piece of data from the data set. It could be anything really.
 License: MIT + file LICENSE
 Config/roxygen2/version: 8.1.2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
+Imports: 
+    dplyr
+Depends: 
+    R (>= 3.5)
+LazyData: true
